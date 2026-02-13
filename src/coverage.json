@@ -1,0 +1,58 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T00:35:53.669Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-11",
+        "summary": "Capture the completion date for each finished study session and save a lightweight past-session record (completion date, studied subject label, and final accuracy percent) on the frontend so it can be shown later as a history list.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/study/pastSessions.ts",
+          "frontend/src/components/study/StudyQuestionnaireDialog.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/study/pastSessions.ts",
+          "frontend/src/components/study/StudyQuestionnaireDialog.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Add a \"Past Sessions\" list to the UI that displays each saved session using the exact label format \"MM/DD/YY - SUBJECT - XX%\" (e.g., \"02/13/26 - Math - 80%\").",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/study/PastSessionsList.tsx",
+          "frontend/src/pages/SubjectPage.tsx",
+          "frontend/src/components/study/StudyResultsPanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/study/PastSessionsList.tsx",
+          "frontend/src/pages/SubjectPage.tsx",
+          "frontend/src/components/study/StudyResultsPanel.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/study/PastSessionsList.tsx",
+    "frontend/src/components/study/StudyQuestionnaireDialog.tsx",
+    "frontend/src/components/study/StudyResultsPanel.tsx",
+    "frontend/src/components/study/pastSessions.ts",
+    "frontend/src/pages/SubjectPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T00:35:53.667Z",
+  "summary": "REQ-11/REQ-12 are largely implemented via a localStorage-backed past-session record and UI lists. However, the completion date is saved as a UTC ISO timestamp, which may not reliably reflect the user’s *local date* at completion around timezone/day-boundary edges. The diff also adds extra UI/utility beyond the request (recent sessions in results, clear-history helper).",
+  "missing_requirements": [
+    {
+      "id": "REQ-11",
+      "requirement": "Store the session completion date such that it reflects the user’s local date at the time the session is completed.",
+      "reason": "The record saves `completionDate` as `new Date().toISOString()` (UTC). When later formatted via `new Date(isoDate)` and `getDate()/getMonth()/getFullYear()` (local), the derived local calendar day can differ from the user’s local completion day near midnight due to the UTC conversion, so the stored date may not reliably represent the local date at completion.",
+      "evidence": [
+        "frontend/src/components/study/StudyQuestionnaireDialog.tsx",
+        "frontend/src/components/study/pastSessions.ts"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "A \"Recent Sessions\" section on the results view showing the last 3 sessions.",
+      "reason": "BuildRequest only asks for saving past sessions and adding a \"Past Sessions\" list; it does not request adding a separate recent-sessions card in the results panel.",
+      "evidence": [
+        "frontend/src/components/study/StudyResultsPanel.tsx"
+      ]
+    },
+    {
+      "description": "A `clearPastSessions()` helper to delete all history from localStorage.",
+      "reason": "No requirement mentions clearing history.",
+      "evidence": [
+        "frontend/src/components/study/pastSessions.ts"
+      ]
+    }
+  ],
+  "confidence": 0.78,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/study/PastSessionsList.tsx",
+    "frontend/src/components/study/StudyQuestionnaireDialog.tsx",
+    "frontend/src/components/study/StudyResultsPanel.tsx",
+    "frontend/src/components/study/pastSessions.ts",
+    "frontend/src/pages/SubjectPage.tsx",
+    "project_state.json"
+  ]
+}

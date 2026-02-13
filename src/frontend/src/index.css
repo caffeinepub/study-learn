@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        /* Warm educational palette - amber/orange primary */
+        --background: 0.98 0.01 60;
+        --foreground: 0.25 0.02 40;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.02 40;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 40;
+        /* Warm amber primary */
+        --primary: 0.65 0.18 50;
+        --primary-foreground: 0.98 0.01 60;
+        /* Soft peach secondary */
+        --secondary: 0.92 0.04 55;
+        --secondary-foreground: 0.35 0.03 45;
+        --muted: 0.95 0.02 58;
+        --muted-foreground: 0.55 0.02 42;
+        /* Warm accent */
+        --accent: 0.88 0.08 48;
+        --accent-foreground: 0.30 0.03 42;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.90 0.02 55;
+        --input: 0.90 0.02 55;
+        --ring: 0.65 0.18 50;
+        --chart-1: 0.646 0.222 41.116;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+    }
+
+    .dark {
+        --background: 0.18 0.02 40;
+        --foreground: 0.95 0.01 58;
+        --card: 0.22 0.02 42;
+        --card-foreground: 0.95 0.01 58;
+        --popover: 0.25 0.02 40;
+        --popover-foreground: 0.95 0.01 58;
+        /* Bright amber for dark mode */
+        --primary: 0.75 0.20 52;
+        --primary-foreground: 0.20 0.02 40;
+        --secondary: 0.30 0.03 45;
+        --secondary-foreground: 0.92 0.02 55;
+        --muted: 0.32 0.03 43;
+        --muted-foreground: 0.70 0.02 50;
+        --accent: 0.45 0.08 48;
+        --accent-foreground: 0.95 0.01 58;
+        --destructive: 0.65 0.22 25;
+        --destructive-foreground: 0.95 0.01 58;
+        --border: 0.35 0.03 44;
+        --input: 0.35 0.03 44;
+        --ring: 0.70 0.18 52;
+        --chart-1: 0.488 0.243 264.376;
+        --chart-2: 0.696 0.17 162.48;
+        --chart-3: 0.769 0.188 70.08;
+        --chart-4: 0.627 0.265 303.9;
+        --chart-5: 0.645 0.246 16.439;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer base {
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-semibold tracking-tight;
+    }
+    
+    h1 {
+        @apply text-4xl md:text-5xl lg:text-6xl;
+    }
+    
+    h2 {
+        @apply text-3xl md:text-4xl;
+    }
+    
+    h3 {
+        @apply text-2xl md:text-3xl;
+    }
+}

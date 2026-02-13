@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Website \"STUDY.LEARN\" with a landing menu, subject pages, and a studying questionnaire including adjustable grade options and specific learning topics.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-landing-menu-page-that-displays-the-title-study-learn-and-four-primary-buttons-math-social-studies-english-lit-and-science",
+      "title": "Create a landing/menu page that displays the title \"STUDY.LEARN\" and four primary buttons: \"Math\", \"Social Studies\", \"English Lit.\", and \"Science\".",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-navigation-so-clicking-a-subject-button-routes-the-user-to-that-subject-s-page-math-social-studies-english-lit-science",
+      "title": "Implement navigation so clicking a subject button routes the user to that subject’s page (Math, Social Studies, English Lit., Science).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-on-each-subject-page-add-a-start-studying-button-that-opens-a-study-questionnaire-ui",
+      "title": "On each subject page, add a \"Start Studying\" button that opens a study questionnaire UI.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-study-questionnaire-include-an-adjustable-grade-option-and-a-way-to-choose-specific-learning-topics-for-the-chosen-subject",
+      "title": "In the study questionnaire, include an adjustable grade option and a way to choose specific learning topics for the chosen subject.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-questionnaire-completion-action-e-g-begin-start-that-validates-required-fields-and-then-shows-a-simple-confirmation-summary-of-the-user-s-selections-subject-grade-topics",
+      "title": "Add a questionnaire completion action (e.g., \"Begin\" / \"Start\") that validates required fields and then shows a simple confirmation/summary of the user’s selections (subject, grade, topics).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-visual-theme-across-the-app-landing-subject-pages-questionnaire-with-consistent-typography-spacing-and-component-styling-avoid-blue-purple-as-the-primary-palette",
+      "title": "Apply a coherent visual theme across the app (landing, subject pages, questionnaire) with consistent typography, spacing, and component styling; avoid blue/purple as the primary palette.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-basic-in-app-study-session-flow-that-starts-when-the-user-clicks-start-learning-from-the-study-session-summary-and-that-ends-with-a-clearly-defined-finish-action",
+      "title": "Implement a basic in-app study session flow that starts when the user clicks \"Start Learning\" from the study session summary, and that ends with a clearly defined \"Finish\" action.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-track-study-session-scoring-total-questions-and-number-correct-and-upon-finishing-the-session-display-a-results-summary-that-includes-a-rounded-percentage-of-correct-answers",
+      "title": "Track study session scoring (total questions and number correct) and, upon finishing the session, display a results summary that includes a rounded percentage of correct answers.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-compute-and-display-a-mastery-level-at-the-end-of-the-study-session-based-on-performance-and-present-it-as-an-easy-to-understand-label-for-the-studied-subject-and-selected-topics",
+      "title": "Compute and display a mastery level at the end of the study session based on performance, and present it as an easy-to-understand label for the studied subject and selected topics.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-clear-post-results-actions-so-the-user-can-either-start-another-session-with-the-same-selections-or-return-to-editing-selections",
+      "title": "Provide clear post-results actions so the user can either start another session with the same selections or return to editing selections.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-capture-the-completion-date-for-each-finished-study-session-and-save-a-lightweight-past-session-record-completion-date-studied-subject-label-and-final-accuracy-percent-on-the-frontend-so-it-can-be-shown-later-as-a-history-list",
+      "title": "Capture the completion date for each finished study session and save a lightweight past-session record (completion date, studied subject label, and final accuracy percent) on the frontend so it can be shown later as a history list.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-past-sessions-list-to-the-ui-that-displays-each-saved-session-using-the-exact-label-format-mm-dd-yy-subject-xx-e-g-02-13-26-math-80",
+      "title": "Add a \"Past Sessions\" list to the UI that displays each saved session using the exact label format \"MM/DD/YY - SUBJECT - XX%\" (e.g., \"02/13/26 - Math - 80%\").",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create landing/menu page titled \"STUDY.LEARN\" with 4 subject buttons (Math, Social Studies, English Lit., Science).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Create individual subject pages for each button (Math, Social Studies, English Lit., Science) accessible from the landing page.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add a \"Start Studying\" button on each subject page that opens a studying questionnaire.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Questionnaire includes adjustable grade options and selection of specific learning topics.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "After a study session, display a results summary showing a rounded percentage of correct answers and a mastery level for the studied subject(s).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add a past study sessions listing/label format like \"MM/DD/YY - SUBJECT - %\" where the date is when the session/test was done, SUBJECT is the studied subject, and % is the session grade/score.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "STUDY.LEARN",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,20 @@
+{
+  "frontend/src/index.css": "Global styles with warm amber/orange educational color palette using OKLCH, custom typography hierarchy, and design tokens for light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom shadows, Inter font family, and design system tokens.",
+  "frontend/src/lib/subjects.ts": "Subject data definitions including four subjects (Math, Social Studies, English Lit., Science) with topics, grade levels, and helper functions.",
+  "frontend/src/components/study/types.ts": "TypeScript interfaces for study preferences, questions, answers, and session results including accuracy and mastery data.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup for landing page and subject pages with nested routing.",
+  "frontend/src/components/layout/AppLayout.tsx": "Shared layout wrapper with footer containing attribution link and dynamic year.",
+  "frontend/src/pages/LandingMenuPage.tsx": "Landing page displaying \"STUDY.LEARN\" title and four subject buttons in a responsive grid with icons and descriptions.",
+  "frontend/src/pages/SubjectPage.tsx": "Individual subject page showing subject details, available topics preview, \"Start Studying\" button, and past sessions history list.",
+  "frontend/src/components/study/StudyQuestionnaireDialog.tsx": "Multi-step dialog flow managing questionnaire → summary → session → results transitions; now saves completed sessions to localStorage with completion date, subject, and accuracy.",
+  "frontend/src/components/study/StudySummaryPanel.tsx": "Summary panel displaying selected preferences with edit and start learning callbacks to transition into the study session.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future React Query hooks (currently empty as no backend queries are needed).",
+  "frontend/src/components/study/scoring.ts": "Pure helper functions to calculate correct answer counts and rounded integer accuracy percentages with safe zero-question handling.",
+  "frontend/src/components/study/mastery.ts": "Deterministic mastery level mapping (Beginner/Developing/Proficient/Mastered) based on accuracy percentage with color utilities for badges.",
+  "frontend/src/components/study/questionGenerator.ts": "Generates deterministic study questions from selected subject and topics for the study session.",
+  "frontend/src/components/study/StudySessionPanel.tsx": "Study session UI that renders questions sequentially, tracks answers, shows progress, and produces a session result on finish.",
+  "frontend/src/components/study/StudyResultsPanel.tsx": "Results summary displaying accuracy, mastery levels, and a \"Recent Sessions\" card showing the last 3 completed sessions with the \"MM/DD/YY - SUBJECT - %\" format.",
+  "frontend/src/components/study/pastSessions.ts": "Local storage module for persisting and retrieving past study session records with date formatting helper (MM/DD/YY format).",
+  "frontend/src/components/study/PastSessionsList.tsx": "Component that displays a scrollable list of past study sessions formatted as \"MM/DD/YY - SUBJECT - %\"."
+}

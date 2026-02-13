@@ -1,0 +1,65 @@
+{
+  "kind": "build_request",
+  "title": "Add past study session history label formatted as \"MM/DD/YY - SUBJECT - %\"",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "text": "Capture the completion date for each finished study session and save a lightweight past-session record (completion date, studied subject label, and final accuracy percent) on the frontend so it can be shown later as a history list.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "I want it to say something like \"??/??/?? - SUBJECT - %\" and the ??/??/?? is the day the test was done, Subject is the subject they done, and % is their grade they Gott on this study session"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When a user clicks \"Finish\" on the last question and reaches results, a new history entry is created that includes: (1) the session completion date, (2) the session subject, and (3) the session accuracy percent.",
+        "The stored completion date reflects the user’s local date at the time the session is completed."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Add a \"Past Sessions\" list to the UI that displays each saved session using the exact label format \"MM/DD/YY - SUBJECT - XX%\" (e.g., \"02/13/26 - Math - 80%\").",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "I want it to say something like \"??/??/?? - SUBJECT - %\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each past session entry is rendered as a single-line label formatted exactly as: two-digit month/two-digit day/two-digit year, space-dash-space, the subject label, space-dash-space, the accuracy percent with a trailing \"%\" sign.",
+        "The subject text shown in the label matches the subject used in the session results (e.g., \"Math\", \"Social Studies\", \"English Lit.\", \"Science\").",
+        "The percent shown in the label matches the session’s displayed accuracy percent in the results view."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit any files under frontend/src/components/ui (Shadcn UI components are read-only).",
+    "Do not modify immutable hook files listed in SYSTEM_CONTEXT (use composition/wrappers instead)."
+  ],
+  "nonGoals": [
+    "Do not add third-party auth providers (only Internet Identity is supported).",
+    "Do not implement real-time sync or multi-device history syncing.",
+    "Do not add external databases or non-Motoko backend services."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

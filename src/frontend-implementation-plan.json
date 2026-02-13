@@ -1,0 +1,53 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Past study session history labels (MM/DD/YY - SUBJECT - XX%)",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "summary": "Persist a lightweight past-session record (local completion date, subject label, accuracy percent) on the frontend when a study session is finished and results are shown.",
+      "acceptanceCriteria": [
+        "When a user clicks \"Finish\" on the last question and reaches results, a new history entry is created that includes: (1) the session completion date, (2) the session subject, and (3) the session accuracy percent.",
+        "The stored completion date reflects the user’s local date at the time the session is completed."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/study/pastSessions.ts",
+          "operation": "create",
+          "description": "Create a small local history module that defines a PastSessionRecord type and provides functions to (1) append a record on session completion and (2) read records back from localStorage; store completion date in a local-date-safe representation (e.g., ISO timestamp plus derived MM/DD/YY formatting helper) so the saved value corresponds to the user’s local date at completion."
+        },
+        {
+          "path": "frontend/src/components/study/StudyQuestionnaireDialog.tsx",
+          "operation": "modify",
+          "description": "On session completion (when transitioning to the results step), call the new past-session persistence helper to save a lightweight record containing completion date (user local date at click), subject label, and final accuracyPercent; keep behavior the same otherwise."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Display a \"Past Sessions\" UI list rendering each saved record with the exact label format \"MM/DD/YY - SUBJECT - XX%\".",
+      "acceptanceCriteria": [
+        "Each past session entry is rendered as a single-line label formatted exactly as: two-digit month/two-digit day/two-digit year, space-dash-space, the subject label, space-dash-space, the accuracy percent with a trailing \"%\" sign.",
+        "The subject text shown in the label matches the subject used in the session results (e.g., \"Math\", \"Social Studies\", \"English Lit.\", \"Science\").",
+        "The percent shown in the label matches the session’s displayed accuracy percent in the results view."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/study/PastSessionsList.tsx",
+          "operation": "create",
+          "description": "Create a PastSessionsList component that reads saved records from the past-sessions module and renders a \"Past Sessions\" section with each entry as a single-line label formatted exactly \"MM/DD/YY - SUBJECT - XX%\". Use existing shadcn-ui components (e.g., Card, Separator, Badge/Text) for consistent styling—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/SubjectPage.tsx",
+          "operation": "modify",
+          "description": "Wire PastSessionsList into the subject page UI (below the main study card, within the existing container) so users can see their saved history list. Use existing shadcn-ui layout components as needed—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/study/StudyResultsPanel.tsx",
+          "operation": "modify",
+          "description": "Optionally surface the PastSessionsList (or a compact recent-sessions view) within the results view so the newly saved entry is immediately visible after finishing; ensure each label matches the exact \"MM/DD/YY - SUBJECT - XX%\" format. Use existing shadcn-ui components—verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

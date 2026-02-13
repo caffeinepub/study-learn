@@ -1,0 +1,44 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-capture-the-completion-date-for-each-finished-study-session-and-save-a-lightweight-past-session-record-completion-date-studied-subject-label-and-final-accuracy-percent-on-the-frontend-so-it-can-be-shown-later-as-a-history-list",
+      "featureTitle": "Capture the completion date for each finished study session and save a lightweight past-session record (completion date, studied subject label, and final accuracy percent) on the frontend so it can be shown later as a history list.",
+      "files": [
+        "frontend/src/components/study/StudyQuestionnaireDialog.tsx",
+        "frontend/src/components/study/pastSessions.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-past-sessions-list-to-the-ui-that-displays-each-saved-session-using-the-exact-label-format-mm-dd-yy-subject-xx-e-g-02-13-26-math-80",
+      "featureTitle": "Add a \"Past Sessions\" list to the UI that displays each saved session using the exact label format \"MM/DD/YY - SUBJECT - XX%\" (e.g., \"02/13/26 - Math - 80%\").",
+      "files": [
+        "frontend/src/components/study/PastSessionsList.tsx",
+        "frontend/src/components/study/StudyResultsPanel.tsx",
+        "frontend/src/pages/SubjectPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
